@@ -1,0 +1,52 @@
+id,subject,true_category,pred_category,category_correct,urgency_score,urgency_expected_high,deadline_precision,deadline_recall,entity_precision,entity_recall,processing_ms,needs_review
+em001,REVISED DRAFT - SUBMIT TODAY,urgent_request,urgent_request,True,0.65,1,0.5,1.0,0.5,1.0,8.04,False
+em002,Assessment link - complete ASAP,urgent_request,urgent_request,True,1.0,1,1.0,0.5,1.0,1.0,1.0,False
+em003,Urgent: build error on main branch,urgent_request,urgent_request,True,1.0,1,1.0,1.0,1.0,1.0,1.04,False
+em004,Registration deadline tomorrow,urgent_request,urgent_request,True,0.85,1,1.0,1.0,1.0,1.0,1.0,False
+em005,Interview confirmation needed by EOD,urgent_request,urgent_request,True,0.775,1,1.0,1.0,1.0,1.0,1.2,False
+em006,Corrections on lab report,urgent_request,urgent_request,True,0.95,1,1.0,1.0,1.0,1.0,0.52,False
+em007,MOU signing - no later than Friday,urgent_request,urgent_request,True,0.3,0,1.0,1.0,1.0,1.0,1.0,False
+em008,Emergency contact form - ASAP,urgent_request,urgent_request,True,0.85,1,0.0,0.0,1.0,1.0,1.0,False
+em009,Report,action_request,action_request,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em010,Feedback on survey paper,action_request,action_request,True,0.15,0,1.0,1.0,0.5,1.0,1.0,False
+em011,Resume upload,action_request,action_request,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em012,Volunteer form,action_request,action_request,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em013,Attendance list,action_request,action_request,True,0.15,0,0.0,0.0,0.5,1.0,0.51,False
+em014,Class notes,action_request,action_request,True,0.15,0,0.0,0.0,1.0,1.0,0.51,False
+em015,Project topic confirmation,action_request,action_request,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em016,Library book,action_request,action_request,True,0.15,0,0.0,0.0,1.0,1.0,0.0,False
+em017,Reschedule project meeting,meeting_coordination,meeting_coordination,True,0.21,0,1.0,1.0,1.0,1.0,2.02,False
+em018,Discussion slot this week,meeting_coordination,meeting_coordination,True,0.3,0,1.0,1.0,0.5,1.0,1.0,False
+em019,Sprint sync,meeting_coordination,meeting_coordination,True,0.3,0,1.0,1.0,1.0,1.0,1.0,False
+em020,Interview slot selection,meeting_coordination,meeting_coordination,True,0.275,0,0.333,1.0,1.0,1.0,1.0,False
+em021,Meeting tomorrow,meeting_coordination,meeting_coordination,True,0.275,0,1.0,1.0,1.0,1.0,1.0,False
+em022,Group study venue,meeting_coordination,meeting_coordination,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em023,Thesis progress call,meeting_coordination,meeting_coordination,True,0.15,0,0.0,0.0,0.5,1.0,1.0,False
+em024,Club orientation RSVP,meeting_coordination,meeting_coordination,True,0.15,0,1.0,1.0,1.0,1.0,1.02,False
+em025,Re: Project outline,follow_up,follow_up,True,0.15,0,0.0,0.0,0.5,1.0,1.0,False
+em026,Internship letter status,follow_up,follow_up,True,0.15,0,0.0,0.0,1.0,1.0,0.0,False
+em027,Group assignment,follow_up,follow_up,True,0.15,0,0.0,0.0,1.0,1.0,1.51,False
+em028,Pending documents,follow_up,follow_up,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em029,Re: Interview availability,follow_up,follow_up,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em030,ID card collection,follow_up,follow_up,True,0.15,0,0.0,0.0,1.0,1.0,0.0,False
+em031,Seminar on Agentic AI,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,2.0,False
+em032,Library hours,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,1.0,False
+em033,Hostel room allocation,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,0.0,False
+em034,Exam timetable,informational,informational,True,0.15,0,0.0,0.0,0.0,0.0,2.51,False
+em035,TCS placement drive,informational,informational,True,0.15,0,1.0,1.0,1.0,1.0,1.0,False
+em036,AI/ML Workshop,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,1.0,False
+em037,Sports day schedule,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,1.0,False
+em038,Holiday list,informational,informational,True,0.15,0,0.0,0.0,0.0,0.0,1.54,False
+em039,Project submission policy,informational,informational,True,0.15,0,0.0,0.0,0.0,0.0,2.0,False
+em040,Alumni meet invitation,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,1.0,False
+em041,Campus maintenance,informational,informational,True,0.15,0,1.0,1.0,0.0,0.0,0.0,False
+em042,Research lab newsletter,informational,informational,True,0.15,0,0.0,0.0,1.0,1.0,2.51,False
+em043,Thanks!,low_priority,low_priority,True,0.3,0,0.0,0.0,0.0,0.0,0.0,False
+em044,Hello,low_priority,low_priority,True,0.15,0,0.0,0.0,0.0,0.0,1.0,False
+em045,Course discount,low_priority,low_priority,True,0.3,0,1.0,1.0,0.0,0.0,1.0,False
+em046,FYI: new project,low_priority,low_priority,True,0.15,0,0.0,0.0,1.0,1.0,1.0,False
+em047,Fwd: fun video,low_priority,low_priority,True,0.15,0,0.0,0.0,0.0,0.0,1.29,False
+em048,Hope all is well,low_priority,low_priority,True,0.15,0,0.0,0.0,0.0,0.0,1.0,False
+em049,Re: TCS placement drive,informational,informational,True,0.15,0,1.0,1.0,1.0,1.0,1.0,False
+em050,Re: Reschedule project meeting,meeting_coordination,meeting_coordination,True,0.21,0,1.0,1.0,1.0,1.0,1.0,False
+em051,Re: Project draft,follow_up,follow_up,True,0.15,0,0.0,0.0,0.0,0.0,1.5,True

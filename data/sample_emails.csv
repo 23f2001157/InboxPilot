@@ -1,0 +1,192 @@
+id,subject,body,category,requires_reply,urgency_high,expected_deadlines,expected_entities,duplicate_group,reference_reply,note
+em001,REVISED DRAFT - SUBMIT TODAY,"Dear Student,
+
+Please submit the revised draft of your project report before 5 pm today. The department needs it for review tomorrow morning. Any late submission will not be accepted.
+
+Regards,
+Prof. Meera Krishnan",urgent_request,yes,1,today,Prof. Meera Krishnan,,"Dear Prof. Meera, I will submit the revised draft before 5 pm today.",Deadline today + penalty -> urgent.
+em002,Assessment link - complete ASAP,"Hi,
+
+The placement cell has opened the TCS aptitude assessment for today. The link expires at noon. Please complete it as soon as possible and do not share the link.
+
+Placement Cell",urgent_request,yes,1,noon; today,"TCS, Placement Cell",,"Hi, thank you. I will complete the assessment before noon today.",Same-day expiry + ASAP -> urgent.
+em003,Urgent: build error on main branch,"Hi,
+
+The build is failing on main and it blocks the demo tomorrow. Can you look at the error log I attached and fix it tonight? This is urgent.
+
+Thanks,
+Arjun",urgent_request,yes,1,tonight; tomorrow,Arjun,,"Hi Arjun, I will look at the build error tonight and push a fix.",Blocking + 'tonight' -> urgent.
+em004,Registration deadline tomorrow,"Dear Student,
+
+This is a reminder that the NSS camp registration form closes tomorrow at 9 am. If you have not registered, please do so immediately, or your seat will be released to the waitlist.
+
+Administrative Office",urgent_request,yes,1,tomorrow,"NSS, Administrative Office",,"Dear Office, I will complete the registration form before tomorrow 9 am.",Short deadline + waitlist penalty.
+em005,Interview confirmation needed by EOD,"Hello,
+
+We would like to confirm your interview slot for the backend developer position. Please confirm by end of day today, otherwise the slot will be reassigned.
+
+Best,
+HR - TechNova",urgent_request,yes,1,end of day; today,"TechNova, HR",,"Hello, I confirm my interview slot. Thank you for the opportunity.",EOD confirmation + slot reassignment.
+em006,Corrections on lab report,"Student,
+
+There are formatting errors in the lab report you submitted. Please correct and resubmit before end of day, or your grade entry will be delayed.
+
+Lab Coordinator",urgent_request,yes,1,end of day,Lab Coordinator,,"Sir, I will correct the report and resubmit it today.",Same-day correction required.
+em007,MOU signing - no later than Friday,"Hi,
+
+The MOU with the university must be signed no later than Friday. Our legal team is waiting on your countersignature. Please prioritise this.
+
+Thanks,
+Priya (Partnerships)",urgent_request,yes,0,Friday,Priya,,"Hi Priya, I will get the MOU countersigned by Friday.",Hard deadline + legal dependency.
+em008,Emergency contact form - ASAP,"Dear Student,
+
+Due to the safety audit tomorrow, all students must fill the emergency contact form immediately. It takes 2 minutes. Submit before the end of the day.
+
+Dean's Office",urgent_request,yes,1,end of the day,Dean's Office,,"Dear Dean's Office, I will fill the emergency contact form today.",ASAP + same-day deadline.
+em009,Report,"Hi,
+
+Could you please share the weekly progress report when you get a chance? No rush, it is just for the project folder.
+
+Thanks,
+Ravi",action_request,yes,0,,Ravi,,"Hi Ravi, sure, I will share the report soon.","Request, explicitly no rush."
+em010,Feedback on survey paper,"Dear Student,
+
+Could you review the attached survey paper and give me your feedback notes by next week? Take your time.
+
+Prof. Anand",action_request,yes,0,next week,Prof. Anand,,"Dear Prof. Anand, I will review the paper and send feedback next week.",Request with a loose deadline.
+em011,Resume upload,"Hello,
+
+Kindly upload your updated resume to the placement portal when you have a moment. It is needed for the recruiter profiles.
+
+Placement Office",action_request,yes,0,,Placement Office,,"Hello, I will upload my resume to the portal soon.",Polite non-urgent request.
+em012,Volunteer form,"Hey,
+
+If you are interested, please fill the volunteer form for the cultural fest. No deadline, just whenever you can.
+
+Shreya",action_request,yes,0,,Shreya,,"Hey Shreya, I will fill the volunteer form.",Optional request.
+em013,Attendance list,"Student,
+
+Could you provide the attendance list for last Friday's lab? I need it to update the register.
+
+Lab Assistant",action_request,yes,0,,Lab Assistant,,"Sure, I will send the attendance list.",Simple data request.
+em014,Class notes,"Hi,
+
+Can you send me the notes from Monday's DS class? I missed the session. Whenever you get free.
+
+Thanks,
+Karan",action_request,yes,0,,"Karan, DS",,"Hi Karan, I will send you the notes.","Peer request, informal."
+em015,Project topic confirmation,"Dear Student,
+
+Please confirm your final project topic via the form linked below by end of this month. No action needed if already done.
+
+Course Coordinator",action_request,yes,0,end of this month,Course Coordinator,,"Dear Coordinator, I will confirm my project topic on the form.","Distant deadline, low urgency."
+em016,Library book,"Hi,
+
+Could you return the library book you borrowed and renew it if you still need it? Thanks.
+
+Librarian",action_request,yes,0,,Librarian,,"Hi, I will return the book to the library.",Small request.
+em017,Reschedule project meeting,"Hi,
+
+Can we reschedule our project meeting to Thursday afternoon? I have a class at 2 PM on Wednesday, so Wednesday no longer works.
+
+Thanks,
+Nikhil",meeting_coordination,yes,0,Thursday; Wednesday,Nikhil,dup_meeting,"Hi Nikhil, Thursday afternoon works for me. Let me know the time.",Scheduling change.
+em018,Discussion slot this week,"Dear Student,
+
+I would like to discuss your internship progress. Please schedule a 20-minute slot with me this week.
+
+Prof. Lakshmi",meeting_coordination,yes,0,this week,Prof. Lakshmi,,"Dear Prof. Lakshmi, I will schedule a slot this week.",Meeting request with loose window.
+em019,Sprint sync,"Team,
+
+Let us fix a time for the sprint sync this week. Share two slots that work for you and I will pick one.
+
+Scrum Master",meeting_coordination,yes,0,this week,Scrum Master,,"Hi, Tuesday 11 AM and Thursday 4 PM work for me.",Collaborative scheduling.
+em020,Interview slot selection,"Hello,
+
+Please pick a convenient interview slot from the scheduling link. Slots are available Monday to Friday next week.
+
+Recruiter - DataWorks",meeting_coordination,yes,0,next week,"DataWorks, Recruiter",,"Hello, I have picked a slot on the scheduling link.",Meeting/event via link.
+em021,Meeting tomorrow,"Hi,
+
+Are you available for a short meeting tomorrow at 2 PM to go over the demo? Let me know.
+
+Rohan",meeting_coordination,yes,0,tomorrow,Rohan,,"Hi Rohan, yes, 2 PM tomorrow works.",Direct availability question.
+em022,Group study venue,"Hey,
+
+Where should we study for the DBMS quiz? Confirm the library room or somewhere else.
+
+Ananya",meeting_coordination,yes,0,,"Ananya, DBMS",,"Hey Ananya, the library room works for me.",Casual coordination.
+em023,Thesis progress call,"Dear Student,
+
+Please book a call with me to discuss your thesis progress before the midterm review.
+
+Guide - Dr. Rao",meeting_coordination,yes,0,,Dr. Rao,,"Dear Dr. Rao, I will book a call before the review.",Meeting request.
+em024,Club orientation RSVP,"Hi,
+
+The coding club orientation is on Saturday. RSVP with your preferred time slot so we can plan the batches.
+
+Club Secretary",meeting_coordination,yes,0,Saturday,Club Secretary,,"Hi, I will RSVP with my preferred slot.",Event + time preference.
+em025,Re: Project outline,"Hi,
+
+Following up on the project outline I requested last week. Any update on when you can send it?
+
+Prof. Meera",follow_up,yes,0,,Prof. Meera,,"Dear Prof. Meera, I will send the outline shortly.",Chasing a previous request.
+em026,Internship letter status,"Hi,
+
+Just checking in on the internship offer letter status. Any update from the company?
+
+Mentor",follow_up,yes,0,,Mentor,,"Hi, I will check with the company and update you.",Status check.
+em027,Group assignment,"Hey,
+
+Checking in on the group assignment. Have you started your part? Any update?
+
+Divya",follow_up,yes,0,,Divya,,"Hey Divya, yes, I have started my part.",Peer check-in.
+em028,Pending documents,"Dear Student,
+
+Reminder: a few documents are still pending in your profile. Please submit them at the earliest.
+
+Placement Cell",follow_up,yes,0,,Placement Cell,,"Dear Placement Cell, I will submit the pending documents.",Reminder / follow-up.
+em029,Re: Interview availability,"Hello,
+
+Following up on your interview availability for the final round. Haven't heard back yet.
+
+HR - CodeCraft",follow_up,yes,0,,"CodeCraft, HR",,"Hello, apologies for the delay, I am available for the final round.",Chasing availability.
+em030,ID card collection,"Hi,
+
+Any update on the ID card collection schedule? I haven't received a notification yet.
+
+Sameer",follow_up,yes,0,,Sameer,,"Hi Sameer, I will find out and let you know.",Question-style follow-up.
+em031,Seminar on Agentic AI,"Dear Students,
+
+The department is hosting a seminar on Agentic AI on August 15, 2026 at 3 PM in the seminar hall. All students are invited to attend. No registration is required.",informational,no,0,"August 15, 2026",,,,"Announcement, no action."
+em032,Library hours,Notice: The central library will remain open until 9 PM on weekdays from next Monday. Weekend hours are unchanged. Please plan accordingly.,informational,no,0,next Monday,,,,Policy notice.
+em033,Hostel room allocation,"Dear Residents,
+
+Room allocations for the new wing are now published on the hostel notice board. Please check your allotted room before Friday.",informational,no,0,Friday,,,,Notice with a check-by date.
+em034,Exam timetable,The end-semester exam timetable has been released. It is available on the university portal. Please verify your subject-wise schedule and report any clashes to the exam cell.,informational,no,0,,,,,Announcement.
+em035,TCS placement drive,"Greetings,
+
+TCS will conduct its campus drive on Friday, August 14, 2026. Eligibility details are in the attached PDF. Keep your documents ready.",informational,no,0,"Friday; August 14, 2026",TCS,dup_tcs,,Drive announcement; docs to keep ready.
+em036,AI/ML Workshop,"A hands-on workshop on Machine Learning will be conducted in Lab 4 on September 2, 2026. Seats are limited and will be allotted on a first-come basis.",informational,no,0,"September 2, 2026",,,,Workshop info; no explicit registration action asked.
+em037,Sports day schedule,"The annual sports day will be held on the main ground from 8 AM to 4 PM on October 5, 2026. Participants must report to the sports office by 7:30 AM.",informational,no,0,"October 5, 2026",,,,Event notice.
+em038,Holiday list,Please be informed that the institute will observe holidays from December 24 to January 2 on account of winter break. Regular classes resume on January 3.,informational,no,0,,,,,Calendar notice.
+em039,Project submission policy,New policy: all project submissions must now be made through the e-portal. Hard copies will not be accepted from next semester onward.,informational,no,0,next semester,,,,Policy change notice.
+em040,Alumni meet invitation,"The alumni association cordially invites you to the annual alumni meet on November 21, 2026 in the main auditorium. Please feel free to attend.",informational,no,0,"November 21, 2026",,,,"Invitation, optional attendance."
+em041,Campus maintenance,Notice: The east parking lot will be closed for maintenance this Saturday. Please use the north lot as an alternative during this period.,informational,no,0,Saturday,,,,Facility notice.
+em042,Research lab newsletter,"Welcome to the June newsletter from the Data Science Lab. This edition covers our new publications, ongoing collaborations, and the upcoming reading group.",informational,no,0,,Data Science Lab,,,Newsletter.
+em043,Thanks!,Thanks for your help with the presentation today. Really appreciate it!,low_priority,no,0,,,,,"Gratitude, no action. Short message."
+em044,Hello,Hi! Hope you are doing well. Let's catch up soon.,low_priority,no,0,,,,,Casual greeting.
+em045,Course discount,Get 30% off our online course this week only. Limited seats. Visit the link to learn more.,low_priority,no,0,this week,,,,Promotional / marketing spam.
+em046,FYI: new project,"Just FYI, I started a small project on IoT this semester. Sharing the repo link in case you want to look.",low_priority,no,0,,IoT,,,"FYI, no action."
+em047,Fwd: fun video,"Hi, forwarded this fun video from last night's fest. Watch when you have time!",low_priority,no,0,,,,,Forwarded entertainment.
+em048,Hope all is well,"Hi, just wanted to say hi and hope all is well with your preparation. Talk soon.",low_priority,no,0,,,,,Filler / social email.
+em049,Re: TCS placement drive,"Greetings,
+
+TCS will conduct its campus drive on Friday, August 14, 2026. Eligibility details are in the attached PDF. Keep your documents ready.",informational,no,0,"Friday; August 14, 2026",TCS,dup_tcs,,Near-duplicate of em035 (email system duplicate: same drive re-sent).
+em050,Re: Reschedule project meeting,"Hi,
+
+Can we reschedule our project meeting to Thursday afternoon? I have a class at 2 PM on Wednesday, so Wednesday no longer works.
+
+Thanks,
+Nikhil",meeting_coordination,yes,0,Thursday; Wednesday,Nikhil,dup_meeting,"Hi Nikhil, Thursday afternoon works for me. Let me know the time.",Near-duplicate of em017 (email system duplicate: re-sent message).
+em051,Re: Project draft,Following up - any update?,follow_up,yes,0,,,,,Paper's escalation example: no context -> must be flagged for manual review.

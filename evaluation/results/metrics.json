@@ -1,0 +1,31 @@
+{
+  "n": 51,
+  "triage_accuracy": 1.0,
+  "urgency_accuracy": 1.0,
+  "context_deadlines": {
+    "precision": 0.821,
+    "recall": 0.886
+  },
+  "context_entities": {
+    "precision": 0.865,
+    "recall": 1.0
+  },
+  "reply_relevance": {
+    "mean_score": 2.625,
+    "scale_counts": {
+      "none": 1,
+      "poor": 0,
+      "acceptable": 9,
+      "good": 22
+    }
+  },
+  "processing_time_ms": {
+    "mean": 1.15,
+    "median": 1.0,
+    "p95": 2.26
+  },
+  "explainability_score": 1.0,
+  "duplicate_handling_rate": 1.0,
+  "escalation_rate": 0.02,
+  "llm_used": false
+}

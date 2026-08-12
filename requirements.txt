@@ -1,0 +1,12 @@
+# InboxPilot AI — Python dependencies
+#
+# The core pipeline (inboxpilot/) needs only stdlib + requests; the LLM
+# backend talks to a local Ollama server over HTTP (no SDK required).
+#
+# Streamlit + pandas are used by the UI (ui/app.py) and the benchmark CLI
+# (evaluation/). pytest runs the test suite.
+
+requests>=2.31
+streamlit>=1.40
+pandas>=2.0
+pytest>=8.0
